@@ -1,0 +1,20 @@
+SWYNEX TASK 01 - EXECUTION SUMMARY
+Practice records: 24
+Intent categories: 3
+Tests passed: 3
+Tests failed: 0
+
+T01: Normal input
+Expected: Use account settings to request a reset.
+Observed: Use account settings to request a reset.
+Status: PASS
+
+T02: Missing or empty input
+Expected: Reject empty question
+Observed: Rejected: Question cannot be empty.
+Status: PASS
+
+T03: Constraint violation
+Expected: Reject unsupported action
+Observed: Rejected: Unsupported action: delete user data
+Status: PASS

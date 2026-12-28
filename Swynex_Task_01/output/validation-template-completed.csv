@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Use account settings to request a reset.,Use account settings to request a reset.,PASS,Valid password reset record processed.
+T02,Missing or empty input,Reject empty question,Rejected: Question cannot be empty.,PASS,Empty question validation executed.
+T03,Constraint violation,Reject unsupported action,Rejected: Unsupported action: delete user data,PASS,Unsupported action validation executed.
