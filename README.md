@@ -121,7 +121,7 @@ The project generates the following files:
 1. Clone the repository:
 
 ```bash
-git clone 
+git clone http://github.com/Gayathri0828/swynex-ai-internship-task-01/tree/main
 ```
 
 2. Navigate to the project directory:
